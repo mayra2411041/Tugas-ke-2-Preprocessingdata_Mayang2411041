@@ -1,0 +1,16 @@
+﻿No,ID_Nasabah,Status_Pekerjaan,Tipe_HP,Harga_HP (Rp),Skor_Kredit,Disetujui
+1,H-01,Karyawan Tetap,HP Mahal,18.000.000,740,Ya
+2,H-02,Wiraswasta,HP Murah,4.500.000,610,Ya
+3,H-03,Tidak Bekerja,HP Mahal,15.000.000,420,Tidak
+4,H-04,Karyawan Tetap,HP Murah,5.000.000,NaN,Ya
+5,H-05,Wiraswasta,HP Mahal,22.000.000,690,NaN
+6,H-06,Karyawan Tetap,HP Mahal,13.500.000,710,Ya
+7,H-07,Tidak Bekerja,HP Murah,3.000.000,NaN,Tidak
+8,H-08,Wiraswasta,HP Murah,6.000.000,630,Ya
+9,H-09,Karyawan Tetap,HP Mahal,25.000.000,780,NaN
+10,H-10,Tidak Bekerja,HP Mahal,16.000.000,400,Tidak
+11,H-11,Karyawan Tetap,HP Murah,4.000.000,NaN,Ya
+12,H-12,Wiraswasta,HP Mahal,19.500.000,670,Tidak
+13,H-13,Karyawan Tetap,HP Murah,5.500.000,650,Ya
+14,H-14,Wiraswasta,HP Murah,3.500.000,600,NaN
+15,H-15,Tidak Bekerja,HP Murah,4.500.000,450,Tidak
