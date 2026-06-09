@@ -1,0 +1,1 @@
+# Tugas-ke-2-Preprocessingdata_Mayang2411041
